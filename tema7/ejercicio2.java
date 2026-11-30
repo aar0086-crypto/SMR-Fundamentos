@@ -31,7 +31,7 @@ public class ejercicio2 {
                 System.out.println("Invierno");
                 break;
             default:
-                System.out.println("Mes no válida");
+                System.out.println("Mes no válido");
         }
     }
 }
